@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>حساب من | موتوپارت</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <div class="page-head">
+      <div class="container">
+        <div class="crumbs"><a href="index.html">خانه</a> / حساب من</div>
+        <h1>حساب من</h1>
+      </div>
+    </div>
+
+    <div class="container" style="padding-top:24px">
+      <div class="tabs">
+        <div class="tab-nav" role="tablist">
+          <button class="active" data-tab="wishlist" role="tab">علاقه‌مندی‌ها</button>
+          <button data-tab="orders" role="tab">سفارش‌های من</button>
+          <button data-tab="backup" role="tab">ذخیره و پشتیبان‌گیری</button>
+        </div>
+        <div class="tab-pane active" id="tab-wishlist"><div id="wishlist"></div></div>
+        <div class="tab-pane" id="tab-orders"><div id="orders"></div></div>
+        <div class="tab-pane" id="tab-backup">
+          <p class="muted" style="margin-bottom:16px">سبد خرید، علاقه‌مندی‌ها، سفارش‌ها و اطلاعات شما به‌صورت خودکار در همین مرورگر ذخیره می‌شود. برای انتقال به دستگاه دیگر، از آن‌ها فایل پشتیبان بگیرید.</p>
+          <div class="backup-grid">
+            <div class="panel"><h2>📥 دریافت پشتیبان</h2><p>همهٔ اطلاعات ذخیره‌شده را به‌صورت یک فایل JSON دانلود کنید.</p><button class="btn btn-dark btn-block" id="export">دانلود فایل پشتیبان</button></div>
+            <div class="panel"><h2>📤 بازیابی پشتیبان</h2><p>فایل پشتیبان قبلی را انتخاب کنید تا اطلاعات برگردد.</p><input type="file" id="import" accept="application/json" hidden><button class="btn btn-ghost btn-block" id="import-btn">انتخاب فایل</button></div>
+            <div class="panel"><h2>🗑 پاک‌سازی اطلاعات</h2><p>همهٔ داده‌های ذخیره‌شده در این مرورگر حذف می‌شود.</p><button class="btn btn-ghost btn-block" id="reset" style="color:var(--red)">حذف همهٔ اطلاعات</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/account.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>محصولات | موتوپارت</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <div class="page-head">
+      <div class="container">
+        <div class="crumbs"><a href="index.html">خانه</a> / محصولات</div>
+        <h1 id="page-title">همهٔ محصولات</h1>
+      </div>
+    </div>
+
+    <div class="container shop">
+      <aside class="filters" id="filters" aria-label="فیلتر محصولات">
+        <h3>دسته‌بندی</h3>
+        <div class="filter-list" id="f-cats"></div>
+
+        <h3>برند</h3>
+        <div class="filter-list" id="f-brands"></div>
+
+        <h3>بازهٔ قیمت (تومان)</h3>
+        <div class="price-inputs">
+          <input class="field ltr" id="f-min" type="number" min="0" step="10000" placeholder="از">
+          <input class="field ltr" id="f-max" type="number" min="0" step="10000" placeholder="تا">
+        </div>
+
+        <h3>موجودی</h3>
+        <label class="check"><input type="checkbox" id="f-stock"> فقط کالاهای موجود</label>
+        <label class="check"><input type="checkbox" id="f-sale"> فقط تخفیف‌دارها</label>
+
+        <button class="btn btn-ghost btn-block" id="f-reset" style="margin-top:18px">پاک‌کردن فیلترها</button>
+      </aside>
+
+      <section>
+        <div class="toolbar">
+          <div>
+            <button class="btn btn-ghost filter-toggle" id="filter-toggle">⚙ فیلترها</button>
+            <span class="muted" id="result-count"></span>
+          </div>
+          <select class="field" id="sort" aria-label="مرتب‌سازی">
+            <option value="popular">محبوب‌ترین</option>
+            <option value="new">جدیدترین</option>
+            <option value="cheap">ارزان‌ترین</option>
+            <option value="expensive">گران‌ترین</option>
+            <option value="discount">بیشترین تخفیف</option>
+            <option value="rating">بیشترین امتیاز</option>
+          </select>
+        </div>
+        <div class="grid" id="list"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer" id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>
